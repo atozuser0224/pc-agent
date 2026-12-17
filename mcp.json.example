@@ -1,0 +1,14 @@
+{
+  "_comment": "Claude Code / Claude Desktop / Cursor 등 MCP 클라이언트 설정 예시. pc-agent 를 설치한 Python 환경의 절대 경로와 API 키를 채워 사용하세요.",
+  "mcpServers": {
+    "pc-agent": {
+      "command": "python",
+      "args": ["-m", "pc_agent", "mcp"],
+      "env": {
+        "DEEPSEEK_API_KEY": "your_deepseek_api_key",
+        "AGENT_MODE": "auto",
+        "PC_AGENT_HUD": "1"
+      }
+    }
+  }
+}
